@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:49:55.230Z",
+ "updatedAt": "2026-12-19T08:50:37.058Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -622,11 +622,11 @@
    "icon": "fa-solid fa-circle-dot",
    "items": [
     {
-     "ar": "بوبا بلوبيري",
-     "en": "Boba Blueberry",
+     "ar": "إضافة بوبا",
+     "en": "إضافة بوبا",
      "dar": "",
      "den": "",
-     "price": "70"
+     "price": "20"
     },
     {
      "ar": "بوبا مانجو",
