@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:02:45.875Z",
+ "updatedAt": "2026-12-19T09:02:57.137Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -962,18 +962,18 @@
      "price": "100"
     },
     {
-     "ar": "مولتن كيك بيستاشيو",
-     "en": "Pistachio Molten Cake",
-     "dar": "",
-     "den": "",
-     "price": "90"
-    },
-    {
      "ar": "مولتن كيك لوتس",
      "en": "Lotus Molten Cake",
      "dar": "",
      "den": "",
      "price": "90"
+    },
+    {
+     "ar": "مولتن كيك بيستاشيو",
+     "en": "Pistachio Molten Cake",
+     "dar": "",
+     "den": "",
+     "price": "100"
     },
     {
      "ar": "مولتن كيك عيد الميلاد",
