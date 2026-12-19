@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:37:10.164Z",
+ "updatedAt": "2026-12-19T09:38:39.968Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -1381,6 +1381,13 @@
      "price": "120"
     }
    ]
+  },
+  {
+   "id": "new-dessert",
+   "ar": "New Dessert",
+   "en": "New Dessert",
+   "icon": "fa-solid fa-cake-candles",
+   "items": []
   }
  ],
  "settings": {
