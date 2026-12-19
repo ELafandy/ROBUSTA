@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:31:31.497Z",
+ "updatedAt": "2026-12-19T09:35:15.953Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -1275,6 +1275,13 @@
     {
      "ar": "ميكس وايت توت",
      "en": "Mix White Chocolate Berries",
+     "dar": "",
+     "den": "",
+     "price": "90"
+    },
+    {
+     "ar": "عسل بالمكسرات",
+     "en": "عسل بالمكسرات",
      "dar": "",
      "den": "",
      "price": "90"
