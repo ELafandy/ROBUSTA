@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:51:56.454Z",
+ "updatedAt": "2026-12-19T08:52:00.656Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -648,13 +648,6 @@
      "dar": "",
      "den": "",
      "price": "15"
-    },
-    {
-     "ar": "بوبا فانيليا ميلك شيك",
-     "en": "Boba Vanilla Milkshake",
-     "dar": "",
-     "den": "",
-     "price": "75"
     }
    ]
   },
