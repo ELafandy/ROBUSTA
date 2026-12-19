@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:39:15.894Z",
+ "updatedAt": "2026-12-19T08:40:10.427Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -560,6 +560,13 @@
     {
      "ar": "كاندي",
      "en": "Candy",
+     "dar": "",
+     "den": "",
+     "price": "70"
+    },
+    {
+     "ar": "بينا كولا",
+     "en": "Bena cola",
      "dar": "",
      "den": "",
      "price": "70"
