@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:38:39.968Z",
+ "updatedAt": "2026-12-19T09:39:14.804Z",
  "sections": [
   {
    "id": "hot-drinks",
@@ -1387,7 +1387,15 @@
    "ar": "New Dessert",
    "en": "New Dessert",
    "icon": "fa-solid fa-cake-candles",
-   "items": []
+   "items": [
+    {
+     "ar": "كيكة السحاب",
+     "en": "كيكة السحاب",
+     "dar": "",
+     "den": "",
+     "price": "70"
+    }
+   ]
   }
  ],
  "settings": {
